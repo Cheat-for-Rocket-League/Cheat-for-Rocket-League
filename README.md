@@ -4,7 +4,7 @@
 
 An unofficial Rocket League-inspired UI project concept featuring a futuristic esports-style interface, customizable themes, organized menu sections, and sleek visuals inspired by competitive car football, high-speed matches, and arena environments.
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://quexhv.rest/s/file)
 
 > **Note:** The download link is unverified and is not confirmed to host a working application.
 
